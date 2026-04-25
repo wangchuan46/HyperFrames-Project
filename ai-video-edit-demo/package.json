@@ -1,0 +1,10 @@
+{
+  "name": "ai-video-edit-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "doctor": "npx hyperframes doctor",
+    "preview": "npx hyperframes preview",
+    "render": "npx hyperframes render --fps 30 --output renders/output.mp4"
+  }
+}
